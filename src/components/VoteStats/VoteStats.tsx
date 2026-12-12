@@ -1,18 +1,13 @@
 import styles from "./VoteStats.module.css";
-import type { Votes } from "../../types/votes";
+import type { Votes } from "@/types/votes";
 
 type VoteStatsProps = {
-    votes: Votes,
-    totalVotes: number,
-    positiveRate: number
-
+  votes: Votes;
+  totalVotes: number;
+  positiveRate: number;
 };
 
-export function VoteStats({
-  votes,
-  totalVotes,
-  positiveRate,
-}: VoteStatsProps) {
+export function VoteStats({ votes, totalVotes, positiveRate }: VoteStatsProps) {
   return (
     <div className={styles.container}>
       <p className={styles.stat}>
